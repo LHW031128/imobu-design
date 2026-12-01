@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>이모부 고객 웹 · 80 신규 회원 · 약관 동의</title>
+<style>
+@font-face{font-family:"Pretendard";src:url(../assets/fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0}
+body{margin:0}
+*,::after,::before,::backdrop,::file-selector-button{box-sizing:border-box;margin:0px;padding:0px;border:0px solid}html,:host{line-height:1.5;text-size-adjust:100%;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}hr{height:0px;color:inherit;border-top-width:1px}abbr:where([title]){text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-0.25em}sup{top:-0.5em}table{text-indent:0px;border-color:inherit;border-collapse:collapse}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea,::file-selector-button{font:inherit;letter-spacing:inherit;color:inherit;border-radius:0px;background-color:transparent;opacity:1}:where(select:is([multiple], [size])) optgroup{font-weight:bolder}:where(select:is([multiple], [size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}::placeholder{color:currentcolor}::placeholder{color:color-mix(currentcolor, transparent)}textarea{resize:vertical}::-webkit-search-decoration{appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0px}::-webkit-datetime-edit,::-webkit-datetime-edit-year-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-meridiem-field{padding-block:0px}::-webkit-calendar-picker-indicator{line-height:1}button,input:where([type="button"], [type="reset"], [type="submit"]),::file-selector-button{appearance:button}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden="until-found"])){display:none !important}*{box-sizing:border-box}
+input::placeholder{color:#888888}
+.primary:hover{background:#0e14d1 !important}
+input:focus{border-color:#1219f7 !important}
+.agree-check{display:flex;align-items:center;gap:12px;flex:1 1 0%;min-width:0;border:0;background:none;padding:0;font-family:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.agree-box{width:24px;height:24px;border-radius:6px;border:1.5px solid #c4c9d1;background:white;color:white;display:flex;align-items:center;justify-content:center;flex:0 0 auto;transition:background-color .12s ease,border-color .12s ease}
+.agree-box svg{opacity:0}
+.agree-check.is-on .agree-box{background:#1219f7;border-color:#1219f7}
+.agree-check.is-on .agree-box svg{opacity:1}
+.agree-check:hover .agree-box{border-color:#1219f7}
+.agree-check:focus-visible{outline:2px solid #1219f7;outline-offset:4px;border-radius:6px}
+.agree-view:hover{color:#1219f7 !important}
+</style>
+</head>
+<body>
+<template id="dc-tpl">
+<div class="app" style="line-height: 1.5; text-size-adjust: 100%; tab-size: 4; font-feature-settings: normal; font-variation-settings: normal; -webkit-tap-highlight-color: transparent; color: #121212; font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; letter-spacing: -1px; min-width: 1080px; min-height: 100vh; background: #ffffff;"> <main class="login-page" style="min-height: 100vh; display: grid; grid-template-columns: 1fr;"><section class="login-panel" style="width: 440px; margin: auto; padding: 40px 0px; display: flex; min-height: 800px; flex-direction: column; justify-content: center;"><svg class="logo large" viewBox="0 0 146 48" role="img" aria-label="이모부" style="display: block; color: #1219f7; width: 110px; height: 36px;"><g fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"><path d="M8 17 24 8l16 9v20L24 45 8 37Z" transform="translate(0 -3)"></path><path d="m8 14 16 9 16-9M24 23v19M16 10l16 9v8"></path></g><g transform="translate(57 8)" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"><ellipse cx="9" cy="13" rx="6.6" ry="8.4"></ellipse><path d="M23 3v27M35 4h17v13H35ZM43.5 22v7M32 29h23M66 3v15h17V3M66 10h17M63 24h23M74.5 24v8"></path></g></svg><form style="margin-top: 50px;"><h1 style="margin-top: 0px; line-height: 1.4; letter-spacing: -1.2px; color: #333333; font-weight: 750; font-size: 30px; margin-bottom: 14px;">서비스 이용을 위해<br>약관에 동의해 주세요</h1><p class="lead" style="margin-top: 0px; color: #666666; font-size: 15px; line-height: 1.65; margin-bottom: 30px;">필수 항목에 동의하면 바로 시작할 수 있어요.</p><div style="border: 1px solid #ebeef2; border-radius: 12px; padding: 18px 18px;"><button type="button" class="agree-check {{ allCls }}" role="checkbox" aria-checked="{{ allOn }}" onClick="{{ toggleAll }}"><span class="agree-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="font-size: 17px; font-weight: 700; color: #222222;">전체 동의</span><span style="font-size: 12px; color: #888888;">선택 항목 포함</span></button></div><div style="padding: 6px 18px 0px;"><div style="display: flex; align-items: center; gap: 10px; padding: 13px 2px;"><button type="button" class="agree-check {{ tCls }}" role="checkbox" aria-checked="{{ tOn }}" onClick="{{ tToggle }}"><span class="agree-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;"><span style="display: flex; gap: 6px; font-size: 15px; color: #333333;"><span style="font-size: 13px; font-weight: 700; color: #1219f7; flex: 0 0 auto;">[필수]</span><span>서비스 이용약관 동의</span></span></span></button><a class="agree-view" href="CW-Terms.html" style="font-size: 13px; color: #888888; text-decoration: underline; text-underline-offset: 3px; flex: 0 0 auto;">보기</a></div><div style="display: flex; align-items: center; gap: 10px; padding: 13px 2px;"><button type="button" class="agree-check {{ pCls }}" role="checkbox" aria-checked="{{ pOn }}" onClick="{{ pToggle }}"><span class="agree-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;"><span style="display: flex; gap: 6px; font-size: 15px; color: #333333;"><span style="font-size: 13px; font-weight: 700; color: #1219f7; flex: 0 0 auto;">[필수]</span><span>개인정보 수집 및 이용 동의</span></span></span></button><a class="agree-view" href="CW-Privacy.html" style="font-size: 13px; color: #888888; text-decoration: underline; text-underline-offset: 3px; flex: 0 0 auto;">보기</a></div><div style="display: flex; align-items: center; gap: 10px; padding: 13px 2px;"><button type="button" class="agree-check {{ aCls }}" role="checkbox" aria-checked="{{ aOn }}" onClick="{{ aToggle }}"><span class="agree-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;"><span style="display: flex; gap: 6px; font-size: 15px; color: #333333;"><span style="font-size: 13px; font-weight: 700; color: #1219f7; flex: 0 0 auto;">[필수]</span><span>만 14세 이상이에요</span></span></span></button></div><div style="display: flex; align-items: center; gap: 10px; padding: 13px 2px;"><button type="button" class="agree-check {{ mCls }}" role="checkbox" aria-checked="{{ mOn }}" onClick="{{ mToggle }}"><span class="agree-box"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;"><span style="display: flex; gap: 6px; font-size: 15px; color: #333333;"><span style="font-size: 13px; font-weight: 700; color: #888888; flex: 0 0 auto;">[선택]</span><span>마케팅 정보 수신 동의</span></span><span style="font-size: 12px; color: #888888;">문자 · 이메일로 혜택과 이벤트 소식을 받아요</span></span></button></div></div><sc-if value="{{ ready }}" hint-placeholder-val="{{ false }}"><a class="primary" href="CW-HomeNew.html" style="font-style: inherit; font-family: inherit; letter-spacing: inherit; height: 56px; border-radius: 8px; padding: 0px 24px; font-weight: 700; font-size: 16px; border: 0px; display: flex; align-items: center; justify-content: center; width: 100%; margin-top: 28px; text-decoration: none; background: #1219f7; color: white; cursor: pointer;">동의하고 시작하기</a></sc-if><sc-if value="{{ notReady }}" hint-placeholder-val="{{ true }}"><button type="button" class="primary" disabled style="font-style: inherit; font-family: inherit; letter-spacing: inherit; height: 56px; border-radius: 8px; padding: 0px 24px; font-weight: 700; font-size: 16px; border: 0px; display: flex; align-items: center; justify-content: center; width: 100%; margin-top: 28px; text-decoration: none; background: #d7dbe2; color: white; cursor: not-allowed;">동의하고 시작하기</button></sc-if></form><p class="login-caption" style="text-align: center; color: #888888; font-size: 12px; line-height: 1.6; margin-top: 32px;">견적 신청부터 이사 완료까지<br>이모부가 함께할게요.</p></section></main> </div>
+</template>
+<script src="../assets/js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { t: false, p: false, a: false, m: false };
+  }
+  renderVals() {
+    const st = this.state;
+    const req = st.t && st.p && st.a;
+    const all = req && st.m;
+    const v = {};
+    v.allOn = all;
+    v.allCls = all ? 'is-on' : '';
+    v.toggleAll = () => this.setState({ t: !all, p: !all, a: !all, m: !all });
+    for (const k of ['t', 'p', 'a', 'm']) {
+      v[k + 'On'] = st[k];
+      v[k + 'Cls'] = st[k] ? 'is-on' : '';
+      v[k + 'Toggle'] = () => this.setState({ [k]: !st[k] });
+    }
+    v.ready = req;
+    v.notReady = !req;
+    return v;
+  }
+}
+DCLite.mount(Component, document.getElementById('dc-tpl'));
+</script>
+</body>
+</html>
